@@ -1,0 +1,2 @@
+- [ ] Upon Scene Change
+- [ ] When new node is added into tree
