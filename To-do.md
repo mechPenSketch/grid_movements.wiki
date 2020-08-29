@@ -5,3 +5,4 @@
 
 ## Features to Add
 - [ ] Set offset to be half of snap step.
+- [ ] Re-adjust position of playing piece upon change of grid size.
