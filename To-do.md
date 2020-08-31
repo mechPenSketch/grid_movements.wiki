@@ -2,9 +2,13 @@
 ## Bugs to Fix
 - [ ] When PlayingPiece is moved on canvas, Grid X and Grid Y in the Inspector is not updated accordingly.
 
+## Minor Adjustments
+- [ ] Making use of `_is_class()`
+
 ## Features to Add
 - [X] Set offset to be half of snap step.
 - [X] Re-adjust position of playing piece upon change of grid size.
+- [ ] Split PlayingPiece into further archtypes such as a playable character.
 
 # This Wiki
 - [ ] Class Diagrams
