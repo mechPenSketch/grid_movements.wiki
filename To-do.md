@@ -9,7 +9,7 @@
 ## Features to Add
 - [X] Set offset to be half of snap step.
 - [X] Re-adjust position of playing piece upon change of grid size.
-- [ ] Split PlayingPiece into further archtypes such as a playable character.
+- [ ] Expand PlayingPiece with further archtypes such as a playable character.
 
 # This Wiki
 - [ ] Class Diagrams
