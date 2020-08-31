@@ -4,6 +4,7 @@
 
 ## Minor Adjustments
 - [ ] Making use of `_is_class()`
+- [ ] Revising Unique Node Icons
 
 ## Features to Add
 - [X] Set offset to be half of snap step.
