@@ -3,7 +3,7 @@
 - [ ] When PlayingPiece is moved on canvas, Grid X and Grid Y in the Inspector is not updated accordingly.
 
 ## Minor Adjustments
-- [ ] Making use of `_is_class()`
+- [X] Making use of `_is_class()`
 - [ ] Revising Unique Node Icons
 
 ## Features to Add
