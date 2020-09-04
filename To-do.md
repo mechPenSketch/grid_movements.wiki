@@ -1,7 +1,7 @@
 # This Project
 ## Bugs to Fix
 - [ ] When PlayingPiece is moved on canvas, Grid X and Grid Y in the Inspector is not updated accordingly.
-- [ ] Changing through Inspector issues
+- [X] Changing through Inspector issues
 
 ## Minor Adjustments
 - [X] Making use of `_is_class()`
@@ -13,4 +13,4 @@
 - [X] Expand PlayingPiece with further archtypes such as a playable character.
 
 # This Wiki
-- [ ] Class Diagrams
+- [X] Class Diagrams
