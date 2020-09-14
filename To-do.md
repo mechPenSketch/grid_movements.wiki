@@ -1,6 +1,6 @@
 # This Project
 ## Bugs to Fix
-- [ ] When PlayingPiece is moved on canvas, Grid X and Grid Y in the Inspector is not updated accordingly.
+- [X] When PlayingPiece is moved on canvas, Grid X and Grid Y in the Inspector is not updated accordingly.
 - [X] Changing through Inspector issues
 
 ## Minor Adjustments
