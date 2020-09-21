@@ -9,4 +9,4 @@
 
 # This Wiki
 - [X] Class Diagrams
-- [ ] Update Class Diagrams
+- [X] Update Class Diagrams
