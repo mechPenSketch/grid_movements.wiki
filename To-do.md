@@ -5,7 +5,7 @@
 - [X] Revising Unique Node Icons
 
 ## Features to Add
-- [ ] Expanded Collision Shape
+- [X] Expanded Collision Shape
 
 # This Wiki
 - [X] Class Diagrams
