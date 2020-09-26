@@ -1,8 +1,8 @@
 # This Project
 ## Bugs to Fix
+- [ ]  Newly-created shapes are not re-adjusted to match snap settings. 
 
 ## Minor Adjustments
-- [ ] Re-adjust size of newly-created shapes to match 
 
 ## Features to Add
 
