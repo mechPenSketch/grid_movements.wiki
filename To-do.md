@@ -2,6 +2,7 @@
 ## Bugs to Fix
 - [ ] Newly-created shapes are not re-adjusted to match snap settings. 
 - [ ] `cell_width` and `cell-height` seem to return to default values when the project is run.
+ * It seems to be because `set_grid_x(gx)` is called during the run, though `cell_width` is already set to default at the call.
 
 ## Minor Adjustments
 
