@@ -1,7 +1,6 @@
-**[Home](https://github.com/mechPenSketch/grid_movements/wiki)**
+**[[Home]]**
 
 [[New Nodes]]
-
-[[Class Diagrams]]
+* [[Class Diagrams]]
 
 Usage
