@@ -1,6 +1,6 @@
 **[[Home]]**
 
-[[Interface Changes]]
+[[Interface]]
 
 [[New Nodes]]
 * [[Class Diagrams]]
